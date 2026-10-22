@@ -1,0 +1,16 @@
+
+services:
+  server1:
+    build: .
+    ports:
+      - "127.0.0.1:2221:22"
+
+  server2:
+    build: .
+    ports:
+      - "127.0.0.1:2222:22"
+
+  server3:
+    build: .
+    ports:
+      - "127.0.0.1:2223:22"
