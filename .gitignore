@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+authorized_keys
+known_hosts
+*.tar.gz
+*.zip
+*.exe
