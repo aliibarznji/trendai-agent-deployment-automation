@@ -1,0 +1,21 @@
+
+---
+- name: Automate software installation
+  hosts: lab_servers
+  become: true
+
+  tasks:
+    - name: Install curl on all servers
+      ansible.builtin.apt:
+        name: curl
+        state: present
+        update_cache: true
+
+    - name: Verify curl installation
+      ansible.builtin.command: curl --version
+      register: curl_result
+      changed_when: false
+
+    - name: Display installation result
+      ansible.builtin.debug:
+        msg: "{{ inventory_hostname }} - curl installed successfully"
