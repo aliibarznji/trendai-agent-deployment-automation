@@ -1,0 +1,11 @@
+
+.git
+.gitignore
+*.pem
+*.key
+*.pfx
+*.p12
+.env
+.env.*
+known_hosts
+README.md
